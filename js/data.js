@@ -13,6 +13,7 @@ export const PROFILE = {
   githubUrl: "https://github.com/dayoadediran",
   linkedinHandle: "adedayo-adediran",
   linkedinUrl: "https://www.linkedin.com/in/adedayo-adediran",
+  email: "adedayo.a.adediran@gmail.com",
   lead:
     "My career has followed one problem at a growing scale: deciding where money should go, and proving whether it worked. It started with farm households and development programs in Nigeria. Today it runs through fraud and credit risk strategy in US digital banking. It is heading toward the risk decisions that move development capital into African economies.",
   thesisQuestion:

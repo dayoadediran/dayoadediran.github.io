@@ -289,15 +289,15 @@ function buildDiagnosis(evalData, optEval, stepUp, decline, optimal) {
     return `Near the efficient frontier: your policy captures ${evalData.fraudCaptureRate.toFixed(0)}% of risk while approving ${evalData.goodApprovalRate.toFixed(1)}% of good customers, within ~${pctGap.toFixed(1)}% of optimal net contribution.`;
   }
   if (decline < optimal.decline - 4) {
-    return `Over-controlling: declining at score ${decline} creates ${formatMoney(evalData.frictionCost)} in false-positive customer friction. Raising the hard decline toward ${optimal.decline} recovers roughly ${formatMoney(gap)} per 10k events.`;
+    return `Over-controlling: declining at score ${decline} creates ${formatMoney(evalData.frictionCost)} in false-positive customer friction. Raising the hard decline cutoff toward ${optimal.decline} recovers roughly ${formatMoney(gap)} per 10k events.`;
   }
   if (decline > optimal.decline + 4) {
-    return `Under-controlling: letting risk pass up to score ${decline} leaves ${formatMoney(evalData.expectedLoss)} in expected loss on the table. Tightening cutoffs toward (${optimal.stepUp} / ${optimal.decline}) adds ${formatMoney(gap)} in net value.`;
+    return `Under-controlling: letting risk pass up to score ${decline} leaves ${formatMoney(evalData.expectedLoss)} in expected loss on the table. Tightening cutoffs toward step-up ${optimal.stepUp} and decline ${optimal.decline} adds ${formatMoney(gap)} in net value.`;
   }
   if (stepUp < optimal.stepUp - 4) {
-    return `Excess step-up friction: routing too many low-risk customers into verification increases drop-off. Nudging the step-up cutoff toward ${optimal.stepUp} improves net contribution by ${formatMoney(gap)}.`;
+    return `Excess step-up friction: routing too many low-risk customers into verification increases drop-off. Raising the step-up cutoff toward ${optimal.stepUp} improves net contribution by ${formatMoney(gap)}.`;
   }
-  return `Step-up band can do more work: shifting the verification cutoff toward ${optimal.stepUp} intercepts high-risk volume before hard decline and lifts net contribution by ${formatMoney(gap)}.`;
+  return `Step-up band can do more work: shifting the step-up cutoff toward ${optimal.stepUp} intercepts high-risk volume before hard decline and lifts net contribution by ${formatMoney(gap)}.`;
 }
 
 export function initDecisionLab() {
