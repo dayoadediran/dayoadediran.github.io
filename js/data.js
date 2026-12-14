@@ -148,22 +148,22 @@ export const CAREER_STOPS = [
     ringRadius: 126,
     scale: "An institution",
     scaleShort: "Institution",
-    title: "Credit, model and enterprise risk",
-    org: "Portfolio credit risk, AI model risk and enterprise risk management",
-    ask: "How much risk can the institution carry, and can it trust the models making the calls?",
+    title: "Credit and portfolio risk",
+    org: "Portfolio credit risk, with AI model risk and enterprise risk governance",
+    ask: "How much credit risk can the institution carry, how should it be priced, and can we trust the models behind the calls?",
     story:
-      "Next the question moves up to the institution as a whole. I am preparing for it now through the FRM and deeper work in AI model risk.",
+      "Next the question moves up to the institution as a whole, anchored in credit and portfolio risk while building the model governance needed as AI takes on more of the decision stack. I am preparing for it now through the FRM and deeper work in AI model risk.",
     work: [
-      "Credit and portfolio risk: concentration, loss forecasting, stress testing and capital across the book.",
-      "AI model risk: validate and govern the machine learning and AI models used in credit and fraud decisions, from conceptual soundness to drift and fairness.",
-      "Enterprise risk management: tie credit, fraud, operational and model risk to one risk appetite the board can act on."
+      "Credit and portfolio risk: concentration, loss forecasting, stress testing, risk pricing and capital across the book.",
+      "AI model risk: validate and govern the machine learning and AI models shaping credit and fraud decisions, from conceptual soundness to drift and fairness.",
+      "Enterprise risk management: connect credit, fraud, operational and model risk to one risk appetite the board can act on."
     ],
     lessonLabel: "What changes",
     lesson:
-      "I'd move from building models to holding them to account, and from single books to the balance sheet.",
+      "I'd move from product-level strategies to the balance sheet, anchoring in portfolio credit risk while holding the models behind it to account.",
     carryLabel: "Why the next step follows",
     carry:
-      "Pricing portfolio risk, governing models and setting risk appetite is the core work of a development finance institution.",
+      "Pricing portfolio credit risk, governing the models behind lending decisions and setting risk appetite is the core work of a development finance institution.",
     relatedSkills: ["Credit risk", "Loss forecasting", "Model monitoring", "Causal inference"]
   },
   {
