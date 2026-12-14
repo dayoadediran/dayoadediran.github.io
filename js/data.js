@@ -15,7 +15,7 @@ export const PROFILE = {
   linkedinUrl: "https://www.linkedin.com/in/adedayo-adediran",
   email: "adedayo.a.adediran@gmail.com",
   lead:
-    "My career has followed one problem at a growing scale: deciding where money should go, and proving whether it worked. It started with farm households and development programs in Nigeria. Today it runs through fraud and credit risk strategy in US digital banking. It is heading toward the risk decisions that move development capital into African economies.",
+    "I started out studying agricultural economics in Nigeria and working with development program data at the International Institute of Tropical Agriculture before moving to the United States for graduate work in econometrics. Now I work on fraud and credit risk strategy at one of the largest financial institutions in US digital banking. Long term, I want to bring all those experiences and skills together and apply them to enhancing the efficiency and outcomes of development finance and programs in Africa.",
   thesisQuestion:
     "One question runs through all of it: where should money go, and did it do what it was meant to do?",
   pathIntro:
