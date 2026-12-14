@@ -7,7 +7,7 @@ export const PROFILE = {
   name: "Adedayo Adediran",
   initials: "AA",
   roleLine: "Fraud and credit risk strategy · Risk analytics",
-  location: "Phoenix, Arizona",
+  location: "United States of America",
   year: "2026",
   githubHandle: "dayoadediran",
   githubUrl: "https://github.com/dayoadediran",
